@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.db
+*.sqlite
+*.log
+dist/
+build/
+*.spec
+venv/
+.env
+rapport_genere/
+.DS_Store
